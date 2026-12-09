@@ -1,572 +1,607 @@
 <!DOCTYPE html>
-
-<html lang="pt-BR">
+<html lang="pt-BR" data-theme="dark">
 
 <head>
-
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Desenvolvimento de Sistemas Personalizados em Brasília | Patrick Ferreira Lima</title>
+    <!-- Google Analytics 4 -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-L58ZV3SYLR"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-L58ZV3SYLR');
+    </script>
+
+    <title>Patrick Ferreira Lima | Desenvolvedor Full Stack & Sistemas com IA em Brasília</title>
 
     <meta name="description"
-        content="Desenvolvimento de sistemas personalizados, landing pages, automações, integrações com IA e aplicações web em Brasília. React, Laravel, PHP, .NET e ChatGPT.">
-
+        content="Desenvolvimento de sistemas personalizados, landing pages, automações, integrações e aplicações web com Inteligência Artificial em Brasília. React, Laravel, PHP, .NET e ChatGPT.">
     <meta name="keywords"
         content="Desenvolvimento de Sistemas Brasília, Sistemas Personalizados, Landing Pages, React, Laravel, PHP, .NET, Inteligência Artificial, ChatGPT, Desenvolvimento Web">
+    <meta name="author" content="Patrick Ferreira Lima">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="google-site-verification" content="QS3E41ENAbpdr8xjIeq6K4K1MNQFnDFdUL00AaxDSno">
 
-    <meta property="og:title" content="Patrick Ferreira Lima | Sistemas Personalizados e IA">
+    <link rel="canonical" href="https://patrickferreiralima.github.io/">
+
+    <meta name="theme-color" content="#030712" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#f6f8fc" media="(prefers-color-scheme: light)">
+
+    <!-- Open Graph (WhatsApp, Facebook, LinkedIn) -->
+    <meta property="og:title" content="Patrick Ferreira Lima | Desenvolvedor Full Stack & IA">
     <meta property="og:description"
-        content="Transformando processos em software através de sistemas personalizados, automações e Inteligência Artificial.">
+        content="Transformo processos em software: sistemas personalizados, automações e Inteligência Artificial em Brasília.">
     <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:site_name" content="Patrick Ferreira Lima">
+    <meta property="og:url" content="https://patrickferreiralima.github.io/">
+    <meta property="og:image" content="https://patrickferreiralima.github.io/assets/profile.jpg">
+    <meta property="og:image:alt" content="Patrick Ferreira Lima, desenvolvedor Full Stack">
 
-    <link rel="icon" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free/svgs/solid/code.svg">
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Patrick Ferreira Lima | Desenvolvedor Full Stack & IA">
+    <meta name="twitter:description"
+        content="Sistemas personalizados, automações e integrações com IA em Brasília.">
+    <meta name="twitter:image" content="https://patrickferreiralima.github.io/assets/profile.jpg">
+
+    <!-- Define o tema antes de pintar a tela, evitando o "flash" -->
+    <script>
+        (function () {
+            try {
+                var t = localStorage.getItem("theme");
+                if (!t) {
+                    t = matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+                }
+                document.documentElement.setAttribute("data-theme", t);
+            } catch (e) {}
+        })();
+    </script>
+
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%233b82f6'/><g fill='none' stroke='%23fff' stroke-width='9' stroke-linecap='round' stroke-linejoin='round'><polyline points='62 33 83 50 62 67'/><polyline points='38 33 17 50 38 67'/></g></svg>">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
         rel="stylesheet">
 
     <link rel="stylesheet" href="./css/style.css">
 
+    <!-- Dados estruturados (schema.org) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Patrick Ferreira Lima",
+      "jobTitle": "Desenvolvedor Full Stack",
+      "description": "Desenvolvedor Full Stack com mais de 6 anos de experiência em sistemas corporativos, aplicações web e integrações com Inteligência Artificial (OpenAI/ChatGPT).",
+      "url": "https://patrickferreiralima.github.io/",
+      "image": "https://patrickferreiralima.github.io/assets/profile.jpg",
+      "email": "patrick.almeida.lima@gmail.com",
+      "telephone": "+55-61-98582-8533",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Brasília",
+        "addressRegion": "DF",
+        "addressCountry": "BR"
+      },
+      "worksFor": {
+        "@type": "Organization",
+        "name": "Centro de Pesquisas Avançadas Wernher von Braun"
+      },
+      "alumniOf": [
+        { "@type": "CollegeOrUniversity", "name": "FAVENI — Faculdade Venda Nova do Imigrante" },
+        { "@type": "CollegeOrUniversity", "name": "UDF Centro Universitário" }
+      ],
+      "knowsAbout": ["PHP", "Laravel", "React", "C#", ".NET", "TypeScript", "Inteligência Artificial", "OpenAI", "ChatGPT", "APIs REST", "Arquitetura de Software", "MySQL", "Docker"],
+      "sameAs": [
+        "https://www.linkedin.com/in/patrick-ferreira-lima/",
+        "https://github.com/PatrickFerreiraLima"
+      ]
+    }
+    </script>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "Patrick Ferreira Lima — Desenvolvimento de Sistemas",
+      "description": "Desenvolvimento de sistemas personalizados, landing pages, automações e integrações com Inteligência Artificial em Brasília.",
+      "url": "https://patrickferreiralima.github.io/",
+      "image": "https://patrickferreiralima.github.io/assets/profile.jpg",
+      "priceRange": "$$",
+      "areaServed": { "@type": "Country", "name": "Brasil" },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Brasília",
+        "addressRegion": "DF",
+        "addressCountry": "BR"
+      },
+      "serviceType": ["Sistemas personalizados", "Landing pages", "Automações", "Integrações com IA", "APIs REST"]
+    }
+    </script>
 </head>
 
 <body>
 
+    <div class="scroll-progress" id="scrollProgress"></div>
+    <canvas class="bg-canvas" id="bgCanvas" aria-hidden="true"></canvas>
+    <div class="bg-grid"></div>
     <div class="bg-blur"></div>
 
     <header class="header">
-
         <div class="container">
-
             <nav>
+                <a href="#" class="logo">Patrick<span>.dev</span></a>
 
-                <a href="#" class="logo">
-                    Patrick.dev
-                </a>
-
-                <div class="nav-links">
-
-                    <a href="#solucoes">Soluções</a> <a href="#cases">Projetos</a> <a href="#sobre">Sobre</a> <a
-                        href="#contato">Contato</a>
-
+                <div class="nav-links" id="navLinks">
+                    <a href="#solucoes">Soluções</a>
+                    <a href="#cases">Projetos</a>
+                    <a href="#trajetoria">Trajetória</a>
+                    <a href="#sobre">Sobre</a>
+                    <a href="#contato">Contato</a>
                 </div>
 
-                <a href="https://wa.me/5561985828533" target="_blank" class="btn-primary desktop-btn">
+                <div class="nav-actions">
+                    <button class="theme-toggle" id="themeToggle" aria-label="Alternar tema claro/escuro"
+                        title="Alternar tema">
+                        <!-- sol (aparece no tema escuro) -->
+                        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="4" />
+                            <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" />
+                        </svg>
+                        <!-- lua (aparece no tema claro) -->
+                        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" />
+                        </svg>
+                    </button>
 
-                    Solicitar orçamento </a>
+                    <a href="https://wa.me/5561985828533" target="_blank" rel="noopener"
+                        class="btn-primary desktop-btn">Falar comigo</a>
 
+                    <button class="hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false">
+                        <span></span><span></span><span></span>
+                    </button>
+                </div>
             </nav>
-
         </div>
-
     </header>
 
+    <!-- HERO -->
     <section class="hero">
-
         <div class="container hero-grid">
-
             <div class="hero-content">
-
-                <span class="badge">
-                    Sistemas • Automação • Inteligência Artificial
-                </span>
+                <span class="badge">Disponível para novos projetos</span>
 
                 <h1>
                     Sua empresa cresceu.
-                    Seus processos acompanharam esse crescimento?
+                    Seus <span class="gradient-text">processos</span> acompanharam?
                 </h1>
 
                 <p>
-                    Desenvolvemos sistemas personalizados, plataformas web,
-                    automações e integrações que ajudam empresas a reduzir
-                    trabalho manual, ganhar produtividade e escalar operações.
+                    Sou <strong>Patrick Ferreira Lima</strong>, desenvolvedor Full Stack com
+                    mais de 6 anos de experiência. Trabalho com PHP, Laravel, React e .NET
+                    criando sistemas corporativos, plataformas web e integrações com
+                    Inteligência Artificial (OpenAI/ChatGPT) que reduzem trabalho manual
+                    e geram impacto real no negócio.
                 </p>
 
                 <div class="hero-actions">
-
-                    <a href="https://wa.me/5561985828533" target="_blank" class="btn-primary">
-
-                        Solicitar diagnóstico </a>
-
-                    <a href="#solucoes" class="btn-secondary">
-
-                        Conhecer soluções </a>
-
+                    <a href="https://wa.me/5561985828533" target="_blank" rel="noopener"
+                        class="btn-primary">Solicitar diagnóstico</a>
+                    <a href="#solucoes" class="btn-secondary">Conhecer soluções</a>
                 </div>
-
             </div>
 
             <div class="hero-dashboard">
-
                 <div class="dashboard-card">
-
                     <div class="dashboard-header">
-
                         <div class="dashboard-dot red"></div>
                         <div class="dashboard-dot yellow"></div>
                         <div class="dashboard-dot green"></div>
-
                     </div>
 
-                    <h3>Soluções Digitais Sob Medida</h3>
+                    <h3>Soluções digitais sob medida</h3>
 
                     <div class="dashboard-item">
                         <span>Sistemas Personalizados</span>
-                        <div class="line"></div>
+                        <div class="line" style="width:85%"></div>
                     </div>
-
                     <div class="dashboard-item">
                         <span>Integrações</span>
-                        <div class="line"></div>
+                        <div class="line" style="width:72%"></div>
                     </div>
-
                     <div class="dashboard-item">
                         <span>Landing Pages</span>
-                        <div class="line"></div>
+                        <div class="line" style="width:90%"></div>
                     </div>
-
                     <div class="dashboard-item">
-                        <span>ChatGPT & IA</span>
-                        <div class="line"></div>
+                        <span>ChatGPT &amp; IA</span>
+                        <div class="line" style="width:78%"></div>
                     </div>
-
                     <div class="dashboard-item">
                         <span>APIs Corporativas</span>
-                        <div class="line"></div>
+                        <div class="line" style="width:68%"></div>
                     </div>
-
                 </div>
-
             </div>
-
         </div>
-
     </section>
 
+    <!-- STATS -->
     <section class="stats">
-
         <div class="container stats-grid">
-
             <div class="stat-card reveal">
-                <h3>+5 anos</h3>
-                <p>Desenvolvendo soluções web e sistemas corporativos</p>
+                <h3>+6 anos</h3>
+                <p>Desenvolvendo software desde 2019</p>
             </div>
-
             <div class="stat-card reveal">
                 <h3>Full Stack</h3>
-                <p>Frontend, Backend e Banco de Dados</p>
+                <p>PHP, Laravel, React, C# e .NET</p>
             </div>
-
             <div class="stat-card reveal">
-                <h3>IA Integrada</h3>
-                <p>Experiência prática com ChatGPT e automações</p>
+                <h3>IA &amp; ChatGPT</h3>
+                <p>Integração com OpenAI em produção</p>
             </div>
-
             <div class="stat-card reveal">
-                <h3>APIs REST</h3>
-                <p>Integração entre plataformas e serviços</p>
+                <h3>Pós-graduado</h3>
+                <p>Engenharia de Software e Arquitetura de TI</p>
             </div>
-
         </div>
-
     </section>
 
+    <!-- DESAFIOS -->
     <section class="pain-points">
-
         <div class="container">
-
             <div class="section-title reveal">
-
                 <span>Desafios</span>
-
-                <h2>
-                    Sua equipe perde tempo com isso?
-                </h2>
-
+                <h2>Sua equipe perde tempo com isso?</h2>
             </div>
 
             <div class="grid-4">
-
                 <div class="card reveal">
-
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+                    </div>
                     <h3>Processos em planilhas</h3>
-
-                    <p>
-                        Informações espalhadas entre Excel,
-                        WhatsApp e e-mail dificultam o controle
-                        e aumentam erros operacionais.
-                    </p>
-
+                    <p>Informações espalhadas entre Excel, WhatsApp e e-mail dificultam o controle e aumentam erros operacionais.</p>
                 </div>
-
                 <div class="card reveal">
-
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></svg>
+                    </div>
                     <h3>Retrabalho constante</h3>
-
-                    <p>
-                        Tarefas repetitivas consomem tempo da equipe
-                        e reduzem a produtividade do negócio.
-                    </p>
-
+                    <p>Tarefas repetitivas consomem tempo da equipe e reduzem a produtividade do negócio.</p>
                 </div>
-
                 <div class="card reveal">
-
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 14l4-4 3 3 5-6"/></svg>
+                    </div>
                     <h3>Falta de indicadores</h3>
-
-                    <p>
-                        Sem dados centralizados fica difícil tomar
-                        decisões rápidas e acompanhar resultados.
-                    </p>
-
+                    <p>Sem dados centralizados fica difícil tomar decisões rápidas e acompanhar resultados.</p>
                 </div>
-
                 <div class="card reveal">
-
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1.5 1.5"/><path d="M14 11a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1.5-1.5"/><line x1="8" y1="2" x2="8" y2="4"/></svg>
+                    </div>
                     <h3>Sistemas desconectados</h3>
-
-                    <p>
-                        Ferramentas que não se comunicam geram
-                        processos lentos e informações duplicadas.
-                    </p>
-
+                    <p>Ferramentas que não se comunicam geram processos lentos e informações duplicadas.</p>
                 </div>
-
             </div>
-
         </div>
-
     </section>
 
+    <!-- SOLUÇÕES -->
     <section id="solucoes">
-
         <div class="container">
-
             <div class="section-title reveal">
-
                 <span>Soluções</span>
-
-                <h2>
-                    Transformamos processos em software
-                </h2>
-
+                <h2>Transformo processos em software</h2>
             </div>
 
             <div class="grid-4">
-
                 <div class="card reveal">
-
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                    </div>
                     <h3>Sistemas Personalizados</h3>
-
-                    <p>
-                        Desenvolvemos plataformas sob medida para
-                        centralizar operações, automatizar tarefas
-                        e aumentar a eficiência do negócio.
-                    </p>
-
+                    <p>Plataformas sob medida para centralizar operações, automatizar tarefas e aumentar a eficiência do negócio.</p>
                 </div>
-
                 <div class="card reveal">
-
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9"/><rect x="14" y="3" width="7" height="5"/><rect x="14" y="12" width="7" height="9"/><rect x="3" y="16" width="7" height="5"/></svg>
+                    </div>
                     <h3>Portais e Dashboards</h3>
-
-                    <p>
-                        Indicadores em tempo real para acompanhar
-                        vendas, usuários, processos e performance.
-                    </p>
-
+                    <p>Indicadores em tempo real para acompanhar vendas, usuários, processos e performance.</p>
                 </div>
-
                 <div class="card reveal">
-
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.6" y1="10.5" x2="15.4" y2="6.5"/><line x1="8.6" y1="13.5" x2="15.4" y2="17.5"/></svg>
+                    </div>
                     <h3>Integrações</h3>
-
-                    <p>
-                        Conectamos sistemas internos, APIs,
-                        Google, Microsoft, WhatsApp e plataformas
-                        de terceiros.
-                    </p>
-
+                    <p>Conecto sistemas internos, APIs, Google, Microsoft, WhatsApp e plataformas de terceiros.</p>
                 </div>
-
                 <div class="card reveal">
-
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3v1a3 3 0 0 0-3 3 3 3 0 0 0 0 6 3 3 0 0 0 3 3v1a3 3 0 0 0 6 0v-1a3 3 0 0 0 3-3 3 3 0 0 0 0-6 3 3 0 0 0-3-3V5a3 3 0 0 0-3-3z"/></svg>
+                    </div>
                     <h3>Inteligência Artificial</h3>
-
-                    <p>
-                        Assistentes inteligentes, automações e
-                        fluxos baseados em ChatGPT para reduzir
-                        trabalho manual e acelerar operações.
-                    </p>
-
+                    <p>Assistentes inteligentes, automações e fluxos baseados em ChatGPT para acelerar operações.</p>
                 </div>
-
             </div>
-
         </div>
-
     </section>
 
+    <!-- PROJETOS -->
     <section id="cases">
-
         <div class="container">
-
             <div class="section-title reveal">
-
                 <span>Projetos</span>
-
-                <h2>
-                    Soluções Entregues
-                </h2>
-
+                <h2>Soluções entregues</h2>
             </div>
 
             <div class="cases-grid">
-
                 <div class="case-card reveal">
-
-                    <h3>
-                        Plataforma Integrada com Inteligência Artificial
-                    </h3>
-
-                    <p>
-                        Participação no desenvolvimento de uma solução
-                        corporativa integrada ao ChatGPT para automação
-                        de processos e interação inteligente com usuários.
-                    </p>
-
-                    <div class="tags">
-                        <span>ChatGPT</span>
-                        <span>React</span>
-                        <span>PHP</span>
-                        <span>API REST</span>
-                    </div>
-
+                    <h3>Plataforma integrada com Inteligência Artificial</h3>
+                    <p>Participação no desenvolvimento de uma solução corporativa integrada ao ChatGPT para automação de processos e interação inteligente com usuários.</p>
+                    <div class="tags"><span>ChatGPT</span><span>React</span><span>PHP</span><span>API REST</span></div>
                 </div>
-
                 <div class="case-card reveal">
-
-                    <h3>
-                        Monitoramento e Gestão em Tempo Real
-                    </h3>
-
-                    <p>
-                        Desenvolvimento Full Stack de sistema corporativo
-                        capaz de processar e exibir informações em tempo
-                        real através de integrações e comunicação contínua.
-                    </p>
-
-                    <div class="tags">
-                        <span>React</span>
-                        <span>.NET</span>
-                        <span>MySQL</span>
-                        <span>SSE</span>
-                    </div>
-
+                    <h3>Monitoramento e gestão em tempo real</h3>
+                    <p>Desenvolvimento Full Stack de sistema corporativo capaz de processar e exibir informações em tempo real através de integrações e comunicação contínua.</p>
+                    <div class="tags"><span>React</span><span>.NET</span><span>MySQL</span><span>SSE</span></div>
                 </div>
-
                 <div class="case-card reveal">
-
-                    <h3>
-                        Painel Administrativo Integrado
-                    </h3>
-
-                    <p>
-                        Criação de sistema onde alterações realizadas
-                        pelo administrador eram refletidas automaticamente
-                        em Landing Pages e subpáginas dinâmicas.
-                    </p>
-
-                    <div class="tags">
-                        <span>PHP</span>
-                        <span>Laravel</span>
-                        <span>CakePHP</span>
-                        <span>API REST</span>
-                    </div>
-
+                    <h3>Painel administrativo integrado</h3>
+                    <p>Criação de sistema onde alterações feitas pelo administrador eram refletidas automaticamente em Landing Pages e subpáginas dinâmicas.</p>
+                    <div class="tags"><span>PHP</span><span>Laravel</span><span>CakePHP</span><span>API REST</span></div>
                 </div>
-
                 <div class="case-card reveal">
-
-                    <h3>
-                        Evolução de Plataformas de Grande Porte
-                    </h3>
-
-                    <p>
-                        Atuação na manutenção, otimização e implementação
-                        de novas funcionalidades para ambientes com alto
-                        volume de acessos e conteúdo.
-                    </p>
-
-                    <div class="tags">
-                        <span>React</span>
-                        <span>Laravel</span>
-                        <span>Performance</span>
-                        <span>MySQL</span>
-                    </div>
-
+                    <h3>Evolução de plataformas de grande porte</h3>
+                    <p>Atuação na manutenção, otimização e implementação de novas funcionalidades para ambientes com alto volume de acessos e conteúdo.</p>
+                    <div class="tags"><span>React</span><span>Laravel</span><span>Performance</span><span>MySQL</span></div>
                 </div>
-
             </div>
-
         </div>
-
     </section>
 
+    <!-- TECNOLOGIAS -->
     <section class="technologies">
-
         <div class="container">
-
             <div class="section-title reveal">
-
                 <span>Tecnologias</span>
-
-                <h2>
-                    Stack utilizada
-                </h2>
-
+                <h2>Stack utilizada</h2>
             </div>
 
             <div class="tech-list reveal">
-
-                <span>React</span> <span>Laravel</span> <span>PHP</span> <span>.NET</span> <span>JavaScript</span>
-                <span>TypeScript</span> <span>MySQL</span> <span>Oracle</span> <span>Git</span> <span>OpenAI</span>
-                <span>REST API</span> <span>HTML</span> <span>CSS</span>
-
+                <span>PHP</span><span>Laravel</span><span>CakePHP</span><span>React</span><span>Vue.js</span>
+                <span>C#</span><span>.NET 8</span><span>JavaScript</span><span>TypeScript</span><span>WordPress</span>
+                <span>MySQL</span><span>Oracle</span><span>Entity Framework</span><span>OpenAI</span><span>REST API</span>
+                <span>OAuth 2.0</span><span>Docker</span><span>Git</span><span>GA4 / GTM</span><span>SASS</span>
             </div>
-
         </div>
-
     </section>
 
+    <!-- SOBRE -->
     <section id="sobre">
-
         <div class="container about-grid">
-
             <div class="about-content reveal">
-
                 <span>Sobre</span>
-
-                <h2>
-                    Quem está por trás dos projetos
-                </h2>
-
-                <p>
-                    Sou Patrick Ferreira Lima, desenvolvedor Full Stack
-                    com mais de 5 anos de experiência em desenvolvimento
-                    de sistemas, aplicações corporativas e integrações
-                    com Inteligência Artificial.
-                </p>
-
-                <p>
-                    Minha atuação combina visão técnica, experiência
-                    em negócio e foco na criação de soluções digitais
-                    escaláveis para empresas que desejam crescer com tecnologia.
-                </p>
-
-                <a href="https://www.linkedin.com/in/patrick-ferreira-lima/" target="_blank" class="btn-secondary">
-
-                    Ver LinkedIn </a>
-
+                <h2>Quem está por trás dos projetos</h2>
+                <p>Sou Patrick Ferreira Lima, desenvolvedor Full Stack com mais de 6 anos de experiência em sistemas corporativos escaláveis. Atualmente atuo como Pesquisador de Inovação no Centro de Pesquisas Avançadas Wernher von Braun, com foco em Inteligência Artificial, arquitetura de software e processamento de dados em tempo real.</p>
+                <p>Já atuei em projetos de grande porte — como as plataformas digitais do Correio Braziliense e soluções financeiras com gateways de pagamento — sempre com foco em performance, clean code e impacto no negócio. Sou pós-graduado em Engenharia de Software e em Arquitetura e Infraestrutura de TI.</p>
+                <a href="https://www.linkedin.com/in/patrick-ferreira-lima/" target="_blank" rel="noopener"
+                    class="btn-secondary">Ver LinkedIn</a>
             </div>
 
             <div class="profile-box reveal">
+                <img src="./assets/profile.jpg" alt="Foto de Patrick Ferreira Lima, desenvolvedor Full Stack"
+                    width="840" height="1089" loading="lazy" decoding="async">
+            </div>
+        </div>
+    </section>
 
-                <img src="./assets/profile.jpg" alt="Patrick Ferreira Lima">
-
+    <!-- TRAJETÓRIA (abas) -->
+    <section id="trajetoria">
+        <div class="container">
+            <div class="section-title reveal">
+                <span>Trajetória</span>
+                <h2>Mais de 6 anos construindo software</h2>
             </div>
 
-        </div>
+            <div class="tabs reveal">
+                <div class="tab-buttons" role="tablist">
+                    <button class="tab-btn active" data-tab="exp" role="tab" aria-selected="true">Experiência</button>
+                    <button class="tab-btn" data-tab="edu" role="tab" aria-selected="false">Formação</button>
+                    <button class="tab-btn" data-tab="cert" role="tab" aria-selected="false">Certificações</button>
+                </div>
 
+                <!-- Experiência -->
+                <div class="tab-panel active" id="tab-exp" role="tabpanel">
+                    <div class="timeline">
+
+                        <div class="timeline-item">
+                            <div class="timeline-head">
+                                <h3>Pesquisador de Inovação Trainee III</h3>
+                                <span class="period">fev 2025 — atual</span>
+                            </div>
+                            <p class="company">Centro de Pesquisas Avançadas Wernher von Braun</p>
+                            <p class="role-desc">Aplicações corporativas com foco em IA (OpenAI/ChatGPT), arquitetura de software, automação e processamento de dados em tempo real. Full Stack com PHP, Laravel, React, C# e ASP.NET Core 8, autenticação OAuth 2.0, SSE e Docker.</p>
+                            <div class="tags"><span>Laravel</span><span>React</span><span>C# / .NET 8</span><span>OpenAI</span><span>OAuth 2.0</span><span>Docker</span></div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="timeline-head">
+                                <h3>Desenvolvedor Full Stack</h3>
+                                <span class="period">fev 2025 — jan 2026</span>
+                            </div>
+                            <p class="company">CashPago</p>
+                            <p class="role-desc">Soluções financeiras e integrações com gateways de pagamento. Painel administrativo em PHP refletindo conteúdos em tempo real em landing pages, criação de páginas a partir do Figma e rastreamento com GTM, GA4 e Meta CAPI.</p>
+                            <div class="tags"><span>PHP</span><span>Laravel</span><span>CakePHP</span><span>Pagamentos</span><span>GA4 / GTM</span></div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="timeline-head">
+                                <h3>Analista Desenvolvedor Full Stack</h3>
+                                <span class="period">jan 2024 — out 2024</span>
+                            </div>
+                            <p class="company">TECTO Tecnologia · Correio Braziliense</p>
+                            <p class="role-desc">Sustentação e evolução das plataformas digitais do Correio Braziliense, com alto volume de acessos: PHP, Laravel, WordPress e React, Web Stories, componentes editoriais e integrações com redes sociais.</p>
+                            <div class="tags"><span>PHP</span><span>Laravel</span><span>WordPress</span><span>React</span><span>SASS</span></div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="timeline-head">
+                                <h3>Full Stack Developer</h3>
+                                <span class="period">mar 2023 — fev 2024</span>
+                            </div>
+                            <p class="company">Opportuna Tecnologia · Correio Braziliense</p>
+                            <p class="role-desc">Desenvolvimento e manutenção de portais de notícias e plataformas de conteúdo, com integrações OpenAI/ChatGPT, APIs REST e otimização de performance.</p>
+                            <div class="tags"><span>Laravel</span><span>React</span><span>OpenAI</span><span>WordPress</span><span>MySQL</span></div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="timeline-head">
+                                <h3>Desenvolvedor Full Stack Pleno</h3>
+                                <span class="period">abr 2022 — mar 2023</span>
+                            </div>
+                            <p class="company">Basis Tecnologia da Informação</p>
+                            <p class="role-desc">Ciclo completo de desenvolvimento de sistemas corporativos com PHP, Laravel e React, integração com Oracle e pipelines de CI/CD (Jenkins e GitLab).</p>
+                            <div class="tags"><span>Laravel</span><span>React</span><span>Oracle</span><span>CI/CD</span><span>Jenkins</span></div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="timeline-head">
+                                <h3>Analista de TI Pleno</h3>
+                                <span class="period">dez 2021 — abr 2022</span>
+                            </div>
+                            <p class="company">STE · DNIT (Dep. Nacional de Infraestrutura de Transportes)</p>
+                            <p class="role-desc">Desenvolvimento Full Stack de sistemas institucionais do DNIT com PHP, Vue.js e MySQL, incluindo manutenção corretiva e evolutiva.</p>
+                            <div class="tags"><span>PHP</span><span>Vue.js</span><span>MySQL</span></div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="timeline-head">
+                                <h3>Especialista em Suporte de TI</h3>
+                                <span class="period">jul 2020 — jan 2021</span>
+                            </div>
+                            <p class="company">CookGo</p>
+                            <p class="role-desc">Suporte técnico, levantamento de requisitos, wireframes e melhorias de usabilidade (UX/UI) da plataforma, com foco em Customer Success.</p>
+                            <div class="tags"><span>Suporte</span><span>UX/UI</span><span>Requisitos</span></div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="timeline-head">
+                                <h3>Estagiário de Programação</h3>
+                                <span class="period">mar 2019 — jul 2020</span>
+                            </div>
+                            <p class="company">Boa Imagem</p>
+                            <p class="role-desc">Primeiros passos na área: desenvolvimento web, templates, WordPress e Elementor, além de suporte técnico e infraestrutura.</p>
+                            <div class="tags"><span>HTML</span><span>CSS</span><span>WordPress</span></div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Formação -->
+                <div class="tab-panel" id="tab-edu" role="tabpanel">
+                    <div class="detail-grid">
+                        <div class="detail-card">
+                            <span class="period">ago 2023 — abr 2025</span>
+                            <h3>Pós-graduação · Engenharia de Software</h3>
+                            <p>Faculdade Venda Nova do Imigrante — FAVENI</p>
+                        </div>
+                        <div class="detail-card">
+                            <span class="period">fev 2024 — jul 2025</span>
+                            <h3>Pós-graduação · Arquitetura e Infraestrutura de TI</h3>
+                            <p>Faculdade Venda Nova do Imigrante — FAVENI</p>
+                        </div>
+                        <div class="detail-card">
+                            <span class="period">jun 2018 — jun 2020</span>
+                            <h3>Técnico em Análise de Sistemas</h3>
+                            <p>UDF Centro Universitário</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Certificações -->
+                <div class="tab-panel" id="tab-cert" role="tabpanel">
+                    <div class="cert-list">
+                        <div class="cert-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.5 13.5 17 22l-5-3-5 3 1.5-8.5"/></svg>
+                            <span>Problem Solving (Basic) — HackerRank</span>
+                        </div>
+                        <div class="cert-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.5 13.5 17 22l-5-3-5 3 1.5-8.5"/></svg>
+                            <span>JavaScript (Basic) — HackerRank</span>
+                        </div>
+                        <div class="cert-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.5 13.5 17 22l-5-3-5 3 1.5-8.5"/></svg>
+                            <span>EF SET Certificate™ — Proficiência em Inglês</span>
+                        </div>
+                        <div class="cert-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.5 13.5 17 22l-5-3-5 3 1.5-8.5"/></svg>
+                            <span>Como Lidar com o Estresse no Trabalho</span>
+                        </div>
+                        <div class="cert-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.5 13.5 17 22l-5-3-5 3 1.5-8.5"/></svg>
+                            <span>Como Melhorar suas Competências de Escuta</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
     </section>
 
+    <!-- SEO -->
     <section class="seo-section">
-
         <div class="container reveal">
-
-            <h2>
-                Desenvolvimento de Sistemas em Brasília
-            </h2>
-
-            <p>
-                Atuamos no desenvolvimento de sistemas personalizados,
-                plataformas web, landing pages, integrações e automações
-                para empresas de Brasília e todo o Brasil.
-            </p>
-
-            <p>
-                Utilizamos tecnologias modernas como React, Laravel,
-                PHP, .NET e Inteligência Artificial para construir
-                soluções escaláveis e alinhadas às necessidades
-                de cada negócio.
-            </p>
-
+            <h2>Desenvolvimento de sistemas em Brasília</h2>
+            <p>Atuo no desenvolvimento de sistemas personalizados, plataformas web, landing pages, integrações e automações para empresas de Brasília e de todo o Brasil.</p>
+            <p>Utilizo tecnologias modernas como React, Laravel, PHP, .NET e Inteligência Artificial para construir soluções escaláveis e alinhadas às necessidades de cada negócio.</p>
         </div>
-
     </section>
 
+    <!-- CONTATO / CTA -->
     <section id="contato" class="cta">
-
         <div class="container reveal">
-
-            <h2>
-                Vamos construir sua próxima solução?
-            </h2>
-
-            <p>
-                Conte sua necessidade e receba uma proposta personalizada.
-            </p>
-
-            <a href="https://wa.me/5561985828533" target="_blank" class="btn-primary btn-large">
-
-                Solicitar orçamento </a>
-
+            <div class="cta-box">
+                <h2>Vamos construir sua próxima solução?</h2>
+                <p>Me conte sua necessidade e receba uma proposta personalizada. Respondo pessoalmente.</p>
+                <a href="https://wa.me/5561985828533" target="_blank" rel="noopener"
+                    class="btn-primary btn-large">Falar comigo no WhatsApp</a>
+            </div>
         </div>
-
     </section>
 
     <footer>
-
         <div class="container">
-
             <div class="footer-content">
-
                 <div>
-
-                    <h3>Patrick.dev</h3>
-
-                    <p>
-                        Sistemas personalizados, automação e IA.
-                    </p>
-
+                    <h3>Patrick<span>.dev</span></h3>
+                    <p>Sistemas personalizados, automação e IA.</p>
                 </div>
-
                 <div class="footer-links">
-
-                    <a href="mailto:patrick.almeida.lima@gmail.com">
-                        E-mail
-                    </a>
-
-                    <a href="https://www.linkedin.com/in/patrick-ferreira-lima/" target="_blank">
-
-                        LinkedIn </a>
-
-                    <a href="https://github.com/PatrickFerreiraLima" target="_blank">
-
-                        GitHub </a>
-
+                    <a href="mailto:patrick.almeida.lima@gmail.com">E-mail</a>
+                    <a href="https://www.linkedin.com/in/patrick-ferreira-lima/" target="_blank" rel="noopener">LinkedIn</a>
+                    <a href="https://github.com/PatrickFerreiraLima" target="_blank" rel="noopener">GitHub</a>
                 </div>
-
             </div>
 
+            <p class="visits" id="visits" hidden>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                <span id="visitsCount">—</span> visitas por aqui
+            </p>
         </div>
-
     </footer>
 
     <script src="./js/main.js"></script>
-
 </body>
 
 </html>

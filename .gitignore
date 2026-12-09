@@ -1,0 +1,6 @@
+# Backup local da foto original (não publicar)
+assets/profile-original.jpg
+
+# Sistema
+.DS_Store
+Thumbs.db
