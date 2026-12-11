@@ -280,6 +280,32 @@ nav {
     display: none;
 }
 
+/* seletor de idioma */
+.lang-select {
+    appearance: none;
+    -webkit-appearance: none;
+    height: 42px;
+    padding: 0 30px 0 12px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    background: var(--surface-glass) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%2394a3b8' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E") no-repeat right 10px center;
+    color: var(--heading);
+    font: inherit;
+    font-weight: 600;
+    font-size: .85rem;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.lang-select:hover {
+    border-color: var(--border-strong);
+}
+
+.lang-select option {
+    background: var(--bg-secondary);
+    color: var(--text);
+}
+
 /* hambúrguer */
 .hamburger {
     display: none;
@@ -1019,6 +1045,28 @@ footer {
 @media (max-width: 768px) {
     .detail-grid { grid-template-columns: 1fr; }
     .timeline-item .period { white-space: normal; }
+}
+
+/* ---------- Mobile mais enxuto ---------- */
+@media (max-width: 768px) {
+    section { padding: 56px 0; }
+    .hero { padding: 48px 0 40px; }
+    .stats { padding: 20px 0 56px; }
+    .section-title { margin-bottom: 36px; }
+
+    /* esconde o painel decorativo do topo no celular (encurta bastante) */
+    .hero-dashboard { display: none; }
+
+    .hero-grid { gap: 0; }
+    .stats-grid, .grid-4, .cases-grid { gap: 16px; }
+    .card, .case-card, .stat-card { padding: 22px; }
+    .cta-box { padding: 44px 22px; }
+
+    /* no celular o botão de orçamento vira texto curto */
+    .lang-select { height: 38px; font-size: .8rem; padding: 0 26px 0 10px; }
+    .theme-toggle { width: 38px; height: 38px; }
+    .hamburger { width: 38px; height: 38px; }
+    .nav-actions { gap: 8px; }
 }
 
 /* ---------- Reveal on scroll ---------- */
