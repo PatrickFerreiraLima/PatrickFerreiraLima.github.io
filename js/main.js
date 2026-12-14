@@ -128,101 +128,7 @@ tabBtns.forEach((btn) => {
   });
 });
 
-/* ---------- 8. Fundo animado: rede neural / fluxo de dados ---------- */
-(function () {
-  const canvas = document.getElementById("bgCanvas");
-  if (!canvas) return;
-
-  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const ctx = canvas.getContext("2d");
-  let w, h, points, raf;
-
-  function colors() {
-    const s = getComputedStyle(root);
-    return {
-      dot: (s.getPropertyValue("--primary") || "#3b82f6").trim(),
-      line: (s.getPropertyValue("--accent") || "#8b5cf6").trim(),
-    };
-  }
-  let palette = colors();
-
-  function resize() {
-    w = canvas.width = window.innerWidth;
-    h = canvas.height = window.innerHeight;
-    // densidade proporcional à tela (menos partículas no mobile)
-    const count = Math.min(90, Math.floor((w * h) / 16000));
-    points = Array.from({ length: count }, () => ({
-      x: Math.random() * w,
-      y: Math.random() * h,
-      vx: (Math.random() - 0.5) * 0.4,
-      vy: (Math.random() - 0.5) * 0.4,
-    }));
-  }
-
-  function hexToRgb(hex) {
-    const m = hex.replace("#", "");
-    const n = m.length === 3 ? m.split("").map((c) => c + c).join("") : m;
-    const int = parseInt(n, 16);
-    return `${(int >> 16) & 255}, ${(int >> 8) & 255}, ${int & 255}`;
-  }
-
-  function frame() {
-    ctx.clearRect(0, 0, w, h);
-    const dotRgb = hexToRgb(palette.dot);
-    const lineRgb = hexToRgb(palette.line);
-
-    for (let i = 0; i < points.length; i++) {
-      const p = points[i];
-      p.x += p.vx;
-      p.y += p.vy;
-      if (p.x < 0 || p.x > w) p.vx *= -1;
-      if (p.y < 0 || p.y > h) p.vy *= -1;
-
-      // ponto (um "neurônio")
-      ctx.beginPath();
-      ctx.arc(p.x, p.y, 2, 0, Math.PI * 2);
-      ctx.fillStyle = `rgba(${dotRgb}, 0.7)`;
-      ctx.fill();
-
-      // conexões = sinais fluindo entre eles
-      for (let j = i + 1; j < points.length; j++) {
-        const q = points[j];
-        const dx = p.x - q.x;
-        const dy = p.y - q.y;
-        const dist = Math.hypot(dx, dy);
-        if (dist < 130) {
-          ctx.beginPath();
-          ctx.moveTo(p.x, p.y);
-          ctx.lineTo(q.x, q.y);
-          ctx.strokeStyle = `rgba(${lineRgb}, ${0.18 * (1 - dist / 130)})`;
-          ctx.lineWidth = 1;
-          ctx.stroke();
-        }
-      }
-    }
-    raf = requestAnimationFrame(frame);
-  }
-
-  resize();
-  window.addEventListener("resize", resize);
-
-  if (reduce) {
-    // sem movimento: desenha um quadro estático
-    frame();
-    cancelAnimationFrame(raf);
-  } else {
-    frame();
-  }
-
-  // acompanha a troca de tema
-  if (themeToggle) {
-    themeToggle.addEventListener("click", () => {
-      setTimeout(() => (palette = colors()), 50);
-    });
-  }
-})();
-
-/* ---------- 9. Contador de visitas (serviço externo gratuito) ---------- */
+/* ---------- 8. Contador de visitas (serviço externo gratuito) ---------- */
 (function () {
   const box = document.getElementById("visits");
   const out = document.getElementById("visitsCount");
@@ -242,25 +148,25 @@ tabBtns.forEach((btn) => {
     });
 })();
 
-/* ---------- 10. Brincadeira no console ---------- */
+/* ---------- 9. Brincadeira no console ---------- */
 console.log(
-  "%c Patrick Ferreira Lima %c Sistemas • IA • Automação ",
-  "background:#3b82f6;color:#fff;padding:4px 8px;border-radius:6px 0 0 6px;font-weight:bold",
-  "background:#8b5cf6;color:#fff;padding:4px 8px;border-radius:0 6px 6px 0"
+  "%c Patrick Lima %c Sistemas • IA • Automação ",
+  "background:#d9b872;color:#1a1308;padding:4px 8px;border-radius:3px 0 0 3px;font-weight:bold",
+  "background:#1a1308;color:#d9b872;padding:4px 8px;border-radius:0 3px 3px 0"
 );
 console.log(
   "%cEi, dev curioso(a)! 👀 Inspecionando o código? Respeito. 🤝",
-  "color:#60a5fa;font-size:13px"
+  "color:#d9b872;font-size:13px"
 );
 console.log(
   "%cDigite %cpatrick()%c aqui no console pra uma surpresa…",
-  "color:#94a3b8", "color:#8b5cf6;font-weight:bold", "color:#94a3b8"
+  "color:#9a9388", "color:#e8c874;font-weight:bold", "color:#9a9388"
 );
 
 window.patrick = function () {
   console.log(
     "%c🚀 Bora construir algo juntos?",
-    "font-size:16px;font-weight:bold;color:#3b82f6"
+    "font-size:16px;font-weight:bold;color:#d9b872"
   );
   console.log("📱 WhatsApp : https://wa.me/5561985828533");
   console.log("💼 LinkedIn : https://www.linkedin.com/in/patrick-ferreira-lima/");

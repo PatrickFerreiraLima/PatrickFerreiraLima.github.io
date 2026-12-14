@@ -5,7 +5,7 @@
 const I18N = {
   /* ---------------- PORTUGUÊS ---------------- */
   pt: {
-    "doc.title": "Patrick Ferreira Lima | Desenvolvedor Full Stack & Sistemas com IA em Brasília",
+    "doc.title": "Patrick Lima | Desenvolvedor Full Stack & Sistemas com IA em Brasília",
 
     "nav.solucoes": "Soluções",
     "nav.projetos": "Projetos",
@@ -16,7 +16,7 @@ const I18N = {
 
     "hero.badge": "Disponível para novos projetos",
     "hero.title": 'Sua empresa cresceu. Seus <span class="gradient-text">processos</span> acompanharam?',
-    "hero.desc": "Sou <strong>Patrick Ferreira Lima</strong>, desenvolvedor Full Stack com mais de 6 anos de experiência. Trabalho com PHP, Laravel, React e .NET criando sistemas corporativos, plataformas web e integrações com Inteligência Artificial (OpenAI/ChatGPT) que reduzem trabalho manual e geram impacto real no negócio.",
+    "hero.desc": "Sou <strong>Patrick Lima</strong>, desenvolvedor Full Stack com mais de 6 anos de experiência. Trabalho com PHP, Laravel, React e .NET criando sistemas corporativos, plataformas web e integrações com Inteligência Artificial (OpenAI/ChatGPT) que reduzem trabalho manual e geram impacto real no negócio.",
     "hero.cta1": "Solicitar diagnóstico",
     "hero.cta2": "Conhecer soluções",
 
@@ -58,7 +58,7 @@ const I18N = {
 
     "about.tag": "Sobre",
     "about.title": "Quem está por trás dos projetos",
-    "about.p1": "Sou Patrick Ferreira Lima, desenvolvedor Full Stack com mais de 6 anos de experiência em sistemas corporativos escaláveis. Atualmente atuo como Pesquisador de Inovação no Centro de Pesquisas Avançadas Wernher von Braun, com foco em Inteligência Artificial, arquitetura de software e processamento de dados em tempo real.",
+    "about.p1": "Sou Patrick Lima, desenvolvedor Full Stack com mais de 6 anos de experiência em sistemas corporativos escaláveis. Atualmente atuo como Pesquisador de Inovação no Centro de Pesquisas Avançadas Wernher von Braun, com foco em Inteligência Artificial, arquitetura de software e processamento de dados em tempo real.",
     "about.p2": "Já atuei em projetos de grande porte — como as plataformas digitais do Correio Braziliense e soluções financeiras com gateways de pagamento — sempre com foco em performance, clean code e impacto no negócio. Sou pós-graduado em Engenharia de Software e em Arquitetura e Infraestrutura de TI.",
     "about.linkedin": "Ver LinkedIn",
 
@@ -108,7 +108,7 @@ const I18N = {
 
   /* ---------------- ENGLISH ---------------- */
   en: {
-    "doc.title": "Patrick Ferreira Lima | Full Stack Developer & AI Systems in Brasília",
+    "doc.title": "Patrick Lima | Full Stack Developer & AI Systems in Brasília",
 
     "nav.solucoes": "Solutions",
     "nav.projetos": "Projects",
@@ -119,7 +119,7 @@ const I18N = {
 
     "hero.badge": "Available for new projects",
     "hero.title": 'Your company grew. Did your <span class="gradient-text">processes</span> keep up?',
-    "hero.desc": "I'm <strong>Patrick Ferreira Lima</strong>, a Full Stack developer with over 6 years of experience. I work with PHP, Laravel, React and .NET building corporate systems, web platforms and Artificial Intelligence integrations (OpenAI/ChatGPT) that cut manual work and deliver real business impact.",
+    "hero.desc": "I'm <strong>Patrick Lima</strong>, a Full Stack developer with over 6 years of experience. I work with PHP, Laravel, React and .NET building corporate systems, web platforms and Artificial Intelligence integrations (OpenAI/ChatGPT) that cut manual work and deliver real business impact.",
     "hero.cta1": "Request a diagnosis",
     "hero.cta2": "Explore solutions",
 
@@ -161,7 +161,7 @@ const I18N = {
 
     "about.tag": "About",
     "about.title": "Who's behind the projects",
-    "about.p1": "I'm Patrick Ferreira Lima, a Full Stack developer with over 6 years of experience in scalable corporate systems. I currently work as an Innovation Researcher at the Wernher von Braun Advanced Research Center, focused on Artificial Intelligence, software architecture and real-time data processing.",
+    "about.p1": "I'm Patrick Lima, a Full Stack developer with over 6 years of experience in scalable corporate systems. I currently work as an Innovation Researcher at the Wernher von Braun Advanced Research Center, focused on Artificial Intelligence, software architecture and real-time data processing.",
     "about.p2": "I've worked on large-scale projects — such as Correio Braziliense's digital platforms and financial solutions with payment gateways — always focused on performance, clean code and business impact. I'm a postgraduate in Software Engineering and in IT Architecture and Infrastructure.",
     "about.linkedin": "View LinkedIn",
 
@@ -211,7 +211,7 @@ const I18N = {
 
   /* ---------------- ESPAÑOL ---------------- */
   es: {
-    "doc.title": "Patrick Ferreira Lima | Desarrollador Full Stack & Sistemas con IA en Brasília",
+    "doc.title": "Patrick Lima | Desarrollador Full Stack & Sistemas con IA en Brasília",
 
     "nav.solucoes": "Soluciones",
     "nav.projetos": "Proyectos",
@@ -222,7 +222,7 @@ const I18N = {
 
     "hero.badge": "Disponible para nuevos proyectos",
     "hero.title": 'Tu empresa creció. ¿Tus <span class="gradient-text">procesos</span> acompañaron?',
-    "hero.desc": "Soy <strong>Patrick Ferreira Lima</strong>, desarrollador Full Stack con más de 6 años de experiencia. Trabajo con PHP, Laravel, React y .NET creando sistemas corporativos, plataformas web e integraciones con Inteligencia Artificial (OpenAI/ChatGPT) que reducen el trabajo manual y generan impacto real en el negocio.",
+    "hero.desc": "Soy <strong>Patrick Lima</strong>, desarrollador Full Stack con más de 6 años de experiencia. Trabajo con PHP, Laravel, React y .NET creando sistemas corporativos, plataformas web e integraciones con Inteligencia Artificial (OpenAI/ChatGPT) que reducen el trabajo manual y generan impacto real en el negocio.",
     "hero.cta1": "Solicitar diagnóstico",
     "hero.cta2": "Conocer soluciones",
 
@@ -264,7 +264,7 @@ const I18N = {
 
     "about.tag": "Sobre mí",
     "about.title": "Quién está detrás de los proyectos",
-    "about.p1": "Soy Patrick Ferreira Lima, desarrollador Full Stack con más de 6 años de experiencia en sistemas corporativos escalables. Actualmente trabajo como Investigador de Innovación en el Centro de Investigaciones Avanzadas Wernher von Braun, con foco en Inteligencia Artificial, arquitectura de software y procesamiento de datos en tiempo real.",
+    "about.p1": "Soy Patrick Lima, desarrollador Full Stack con más de 6 años de experiencia en sistemas corporativos escalables. Actualmente trabajo como Investigador de Innovación en el Centro de Investigaciones Avanzadas Wernher von Braun, con foco en Inteligencia Artificial, arquitectura de software y procesamiento de datos en tiempo real.",
     "about.p2": "He trabajado en proyectos de gran porte — como las plataformas digitales de Correio Braziliense y soluciones financieras con pasarelas de pago — siempre con foco en rendimiento, clean code e impacto en el negocio. Soy posgraduado en Ingeniería de Software y en Arquitectura e Infraestructura de TI.",
     "about.linkedin": "Ver LinkedIn",
 
